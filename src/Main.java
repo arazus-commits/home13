@@ -6,7 +6,9 @@ public class Main {
         Product pear = new Product(158, "Груша", 155, "Фрукты");
         System.out.println(apple);
         System.out.println(pear);
-        System.out.println(apple.equals(pear));
+
+        System.out.println(apple.equals(pear)); //тест
+
         Product[] basket = new Product[2];
         basket[0] = apple;
         basket[1] = pear;

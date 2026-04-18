@@ -41,6 +41,6 @@ public class Product {
             return false;
         }
         Product product = (Product) o;
-        return id == product.id && Objects.equals(category, product.category);
+        return id == product.id && Objects.equals(category, product.category); //сравнение примитивов и строк
     }
 }
